@@ -1,0 +1,44 @@
+h1{
+    text-align: center;
+    color: rgb(21, 82, 118);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+form{
+    background-color: rgb(136, 136, 133);
+    width: 400px;
+    height: 300px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 20px;
+    border: 2px solid rgb(11, 11, 11);
+    padding-top: 30px;
+}
+input{
+    margin-top: 20px;
+    padding: 10px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid rgb(11, 11, 11);
+    font-size: 20px;
+    text-align: center;
+}
+input:hover{
+    border: 2px solid rgb(6, 6, 6);
+}
+button{
+    margin-top: 20px;
+    padding: 10px;
+    width: 100px;
+    border-radius: 10px;
+    border: 2px solid rgb(11, 11, 11);
+    font-size: 15px;
+    text-align: center;
+    background-color: rgb(64, 108, 129);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+button:hover{
+    background-color: rgb(184, 186, 134);
+    color: black;
+    border: 2px solid rgb(11, 11, 11);
+}
